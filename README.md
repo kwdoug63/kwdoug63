@@ -19,7 +19,7 @@ Medicine doesn't deploy systems that are "usually right" — it requires verific
 
 ## VAREK — Don't Trust. Verify.
 
-[varek-lang.org](https://varek-lang.org) · [github.com/kwdoug63/varek](https://github.com/kwdoug63/varek) · MIT License · patent-pending
+[varek.org](https://varek.org) · [github.com/kwdoug63/varek](https://github.com/kwdoug63/varek) · MIT License · patent-pending
 
 VAREK is an open-source authorization runtime for autonomous AI agents. The agent proposes an action; VAREK decides whether the policy allows it and enforces that decision at the operating system's kernel. Every agent action is proven allowed, or refused.
 
@@ -87,7 +87,7 @@ My approach to AI safety is not theoretical; it is forged in environments where 
 
 ## Connect & Collaborate
 
-- **VAREK:** [varek-lang.org](https://varek-lang.org)
+- **VAREK:** [varek.org](https://varek.org)
 - **Sober Agentic:** [soberagents.ai](https://soberagents.ai)
 - **LinkedIn:** [linkedin.com/in/kwdoug63](https://linkedin.com/in/kwdoug63)
 - **Email:** kenneth.douglas@soberagents.ai
