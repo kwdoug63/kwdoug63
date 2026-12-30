@@ -19,7 +19,7 @@ Medicine doesn't deploy systems that are "usually right" — it requires verific
 
 ## VAREK — Don't Trust. Verify.
 
-[varek.org](https://varek.org) · [github.com/kwdoug63/varek](https://github.com/kwdoug63/varek) · MIT License · patent-pending
+[varek.org](https://varek.org) · [github.com/kwdoug63/varek](https://github.com/kwdoug63/varek) · MIT License
 
 VAREK is an open-source authorization runtime for autonomous AI agents. The agent proposes an action; VAREK decides whether the policy allows it and enforces that decision at the operating system's kernel. Every agent action is proven allowed, or refused.
 
@@ -66,12 +66,7 @@ My approach to AI safety is not theoretical; it is forged in environments where 
 - **Medical Precision:** Doctor of Medicine (MD), USC Keck School of Medicine. I understand systemic failure and the necessity of "clinical" guardrails in autonomous systems.
 - **Language and Runtime Design:** Built VAREK from first principles — lexer, parser, type system, LLVM backend, standard library and package manager, then the Warden runtime, its SMT decision procedure and its independent proof checker.
 - **Hardware Innovation:** Lead Author of **US Patent 12,037,144 B1** (*Space Railway*). I build systems that rely on the laws of physics and logic, not probability.
-- **Software Innovation:** Lead Author of a three-patent portfolio forming a vertical kernel-to-formal-methods stack for agentic AI safety:
-  - **US Provisional 64/006,104** · Filed Mar 15, 2026 — *Deterministic Safety Guardrails and Outcome Verification for Agentic Systems*
-  - **US Provisional 64/059,592** · Filed May 7, 2026 — *Kernel-Level Interception Architecture for Autonomous Agent Containment*
-  - **US Provisional 64/062,549** · Filed May 11, 2026 — *Compositional Pre-Execution Verification of Agent Action Plans*
-
-  I build systems that rely on the laws of math and logic, not probabilistic guesswork.
+- **Software Innovation:** Author of a kernel-to-formal-methods stack for agentic AI safety: guardrails that verify outcomes, kernel-level containment of the agent, and verification of its whole plan. I build systems that rely on the laws of math and logic, not probabilistic guesswork.
 
 ---
 
